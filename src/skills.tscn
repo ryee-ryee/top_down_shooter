@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://circular_progress.png" type="Texture" id=1]
+[ext_resource path="res://green.png" type="Texture" id=2]
+
+[node name="skills" type="Node2D"]
+
+[node name="TextureProgress" type="TextureProgress" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = 394.0
+margin_top = 138.0
+margin_right = 814.0
+margin_bottom = 732.0
+rect_scale = Vector2( 0.5, 0.5 )
+value = 100.0
+rounded = true
+texture_under = ExtResource( 1 )
+texture_progress = ExtResource( 2 )
+fill_mode = 4

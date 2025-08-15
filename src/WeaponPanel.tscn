@@ -1,0 +1,52 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://src/WeaponPanel.gd" type="Script" id=1]
+[ext_resource path="res://pistol1.png" type="Texture" id=3]
+[ext_resource path="res://rifle1.png" type="Texture" id=5]
+[ext_resource path="res://grenade1.png" type="Texture" id=6]
+
+[node name="WeaponPanel" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -284.0
+margin_top = -112.0
+margin_right = 284.0
+color = Color( 0.101961, 0.168627, 0.180392, 1 )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ColorRect"]
+anchor_left = 0.226562
+anchor_top = 0.786667
+anchor_right = 0.798047
+anchor_bottom = 1.01707
+margin_left = -131.688
+margin_top = -95.1067
+margin_right = 2623.71
+margin_bottom = 647.089
+rect_scale = Vector2( 0.19, 0.18 )
+
+[node name="pistol" type="TextureButton" parent="ColorRect/HBoxContainer"]
+margin_right = 1024.0
+margin_bottom = 768.0
+texture_normal = ExtResource( 3 )
+
+[node name="rifle" type="TextureButton" parent="ColorRect/HBoxContainer"]
+margin_left = 1028.0
+margin_right = 2052.0
+margin_bottom = 768.0
+texture_normal = ExtResource( 5 )
+
+[node name="grenade" type="TextureButton" parent="ColorRect/HBoxContainer"]
+margin_left = 2056.0
+margin_right = 3080.0
+margin_bottom = 768.0
+texture_normal = ExtResource( 6 )

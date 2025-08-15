@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/gun-load-32204.mp3-8490d58ba040d4b7f1be6bf559b11fcb.mp3str"
+
+[deps]
+
+source_file="res://gun-load-32204.mp3"
+dest_files=[ "res://.import/gun-load-32204.mp3-8490d58ba040d4b7f1be6bf559b11fcb.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0
